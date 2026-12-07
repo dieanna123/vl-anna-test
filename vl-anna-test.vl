@@ -22,7 +22,7 @@
               <Choice Kind="ProcessAppFlag" Name="Renderer" />
             </p:NodeReference>
             <Pin Id="N5T9wTCt0GrPLz56jGqRRv" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="Tga1QOw4tKqMWyss4zgJvv" Name="Bounds" Kind="InputPin" DefaultValue="1177, 156, 616, 439" />
+            <Pin Id="Tga1QOw4tKqMWyss4zgJvv" Name="Bounds" Kind="InputPin" DefaultValue="-1928, -128, 1936, 1216" />
             <Pin Id="MmnzKaKIsaqMFEXyvAudW3" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
             <Pin Id="B5QkkiVVxZTLBbZVe4bC1f" Name="Bound to Document" Kind="InputPin" DefaultValue="True" />
             <Pin Id="HECyUjThugBPE7iTzlbOM9" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
@@ -81,12 +81,12 @@
             <Pin Id="M4VsZRdMnEhNyJGSup2VoJ" Name="Output" Kind="OutputPin" />
             <Pin Id="FcADnQ34d9ZPjohusJ6Okt" Name="Bottom Left" Kind="OutputPin" />
           </Node>
-          <Pad Id="QmZxbpbYIEaNTOGTCw4zJF" Comment="Size" Bounds="213,177,35,15" ShowValueBox="true" isIOBox="true" Value="0.19">
+          <Pad Id="QmZxbpbYIEaNTOGTCw4zJF" Comment="Size" Bounds="195,171,35,15" ShowValueBox="true" isIOBox="true" Value="0.05">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="Float32" />
             </p:TypeAnnotation>
           </Pad>
-          <Pad Id="GsA58l7uiv3Nx4r23YhlmB" Comment="Position" Bounds="365,160,35,28" ShowValueBox="true" isIOBox="true" Value="-1, 0">
+          <Pad Id="GsA58l7uiv3Nx4r23YhlmB" Comment="Position" Bounds="365,160,35,28" ShowValueBox="true" isIOBox="true" Value="0, 0">
             <p:TypeAnnotation LastCategoryFullName="2D" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="Vector2" />
             </p:TypeAnnotation>
