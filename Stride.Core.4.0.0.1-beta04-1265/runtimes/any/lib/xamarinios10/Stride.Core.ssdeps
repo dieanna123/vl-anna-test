@@ -1,0 +1,2 @@
+NativeLib;libcore.a;libcore.a
+NativeLib;bin\Release\xamarinios10\any\libNativePath.a;bin\Release\xamarinios10\any\libNativePath.a

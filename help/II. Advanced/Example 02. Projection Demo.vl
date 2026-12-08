@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Document xmlns:p="property" xmlns:r="reflection" Id="JbSzsPanLQ6O9SMO0D4DI6" LanguageVersion="2025.7.4" Version="0.128">
+  <NugetDependency Id="BVdDOfirHqbNXbMJUnkGSb" Location="VL.CoreLib" Version="2025.7.4" />
+  <Patch Id="GZRDIKkSAuvNSn0q8HVAOi">
+    <Canvas Id="DxJ1jkUI7S9MMNNXt27E1P" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
+    <!--
+
+    ************************ Application ************************
+
+-->
+    <Node Name="Application" Bounds="100,100" Id="KWoxlrb6fvsP1sy0N1rZap">
+      <p:NodeReference>
+        <Choice Kind="ContainerDefinition" Name="Process" />
+        <CategoryReference Kind="Category" Name="Primitive" />
+      </p:NodeReference>
+      <Patch Id="Ad7BuW7x2lULH5w1q9vqf4">
+        <Canvas Id="F1KMwbvHWXIL2Uc6P7ZN53" CanvasType="Group">
+          <Node Bounds="677,743,185,19" Id="VttL8FGa1hJMakId6coXMx">
+            <p:NodeReference LastCategoryFullName="Graphics.Skia" LastDependency="VL.Skia.vl">
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+              <Choice Kind="ProcessAppFlag" Name="Renderer" />
+            </p:NodeReference>
+            <Pin Id="EImsTWdFN7iL5F40GDODnp" Name="Node Context" Kind="InputPin" IsHidden="true" />
+            <Pin Id="DueTXNn76I9LksZYCLCTeU" Name="Bounds" Kind="InputPin" DefaultValue="660, 316, 616, 439" />
+            <Pin Id="NZ6q54xXLSoQQmwmTsXSug" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
+            <Pin Id="KVxaBH744EcQE1OwbkFZsW" Name="Bound to Document" Kind="InputPin" DefaultValue="True" />
+            <Pin Id="PLZw421xn8cQH4IlcrigvJ" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
+            <Pin Id="JyPqxEY99UqOBPUuwUjh3E" Name="Always On Top" Kind="InputPin" IsHidden="true" />
+            <Pin Id="DzbZN8WyboaPVgZrgPr7n1" Name="Extend Into Title Bar" Kind="InputPin" IsHidden="true" />
+            <Pin Id="B0h2pfLrl5oM9pum7n9OGh" Name="Input" Kind="InputPin" />
+            <Pin Id="Pmlz5zez9baO7urIOmJp0h" Name="Title" Kind="InputPin" />
+            <Pin Id="UteyAxmOy0RLlEiuX157E8" Name="Title Bar Interaction Width" Kind="InputPin" IsHidden="true" />
+            <Pin Id="NN8dxXlQIamLz5zfKyqxbc" Name="Color" Kind="InputPin" />
+            <Pin Id="RJBRqX85y7ZMvdW4cyjK3I" Name="Clear" Kind="InputPin" />
+            <Pin Id="HLD0jWYt3eKQLHqFKahVfv" Name="Space" Kind="InputPin" />
+            <Pin Id="QYT3OCzDeECN5KAz4SleDT" Name="Show Cursor" Kind="InputPin" />
+            <Pin Id="Nei0eEna8HENrIHOno5tdH" Name="VSync" Kind="InputPin" />
+            <Pin Id="JGtDX8zyezYO3TeiZY8aYe" Name="Commands" Kind="InputPin" IsHidden="true" />
+            <Pin Id="L3BeYAVkDlSOSb1HfyVj62" Name="Enable Keyboard Shortcuts" Kind="InputPin" IsHidden="true" />
+            <Pin Id="CdDRFX5qS1CNfGQcKypyFg" Name="Enabled" Kind="InputPin" />
+            <Pin Id="UUaYB6jCHpaPdPAdUib247" Name="Form Bounds Notifications" Kind="OutputPin" IsHidden="true" />
+            <Pin Id="TVZhAtDbOw7LntJU57NUhY" Name="Form" Kind="OutputPin" />
+            <Pin Id="EKEKHg2U1QNO3Y7yERiD48" Name="ClientBounds" Kind="OutputPin" />
+            <Pin Id="JNUK949RxQeOOuBRq91EK7" Name="Render Time" Kind="OutputPin" />
+          </Node>
+          <Node Bounds="677,841,105,19" Id="SmBO4ka4mZ9PBgEPnFEaT1">
+            <p:NodeReference LastCategoryFullName="System.Windows" LastDependency="VL.CoreLib.Windows.vl">
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+              <Choice Kind="ProcessAppFlag" Name="SetWindowState" />
+            </p:NodeReference>
+            <Pin Id="NhjcH1t3n3hMrZPBkJP0Bm" Name="Node Context" Kind="InputPin" IsHidden="true" />
+            <Pin Id="HN6q4Wl1wK4QIPon0zy0XH" Name="Input" Kind="InputPin" />
+            <Pin Id="In3fPOvGR44Ll4lJwDyKgX" Name="Caption" Kind="InputPin" DefaultValue="Text (BG)" />
+            <Pin Id="OajVtEMWmaSNW0r1W9Z5u4" Name="Border Style" Kind="InputPin" />
+            <Pin Id="CTI40kg95oXMQiJaVCFbOa" Name="Control Box" Kind="InputPin" DefaultValue="True" />
+            <Pin Id="NyTd9UjYippMYbBWCutuab" Name="State" Kind="InputPin" />
+            <Pin Id="GI40X5N6Y27NKrnKAjPjA4" Name="Visible" Kind="InputPin" />
+            <Pin Id="KytCuOXkOQlPcp7bAJCyy3" Name="Output" Kind="OutputPin" />
+          </Node>
+          <Pad Id="ASkcBuPIC6LPeb6HVePBna" Comment="Position" Bounds="936,559,35,28" ShowValueBox="true" isIOBox="true" Value="0, 0">
+            <p:TypeAnnotation LastCategoryFullName="2D" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="Vector2" />
+            </p:TypeAnnotation>
+          </Pad>
+          <Pad Id="VoNat8LudkaMb6bKDrDY0o" Comment="Text" Bounds="957,594,203,41" ShowValueBox="true" isIOBox="true" Value="Vorgestern kam der Nikolaus.">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+          </Pad>
+          <Node Bounds="757,661,105,19" Id="SiUZLEcFUKuN4GGp1ZGs4y">
+            <p:NodeReference LastCategoryFullName="Graphics.Skia.Layers.Text" LastDependency="VL.Skia.vl">
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+              <Choice Kind="ProcessAppFlag" Name="Text" />
+            </p:NodeReference>
+            <Pin Id="BY91iSnLfQRLNHf41bdype" Name="Node Context" Kind="InputPin" IsHidden="true" />
+            <Pin Id="K3WffRruqRoPOWXEkdwmXr" Name="Position" Kind="InputPin" />
+            <Pin Id="N0CEg3OWVwBOvlUAQBRvoI" Name="Size" Kind="InputPin" />
+            <Pin Id="NnD2GZ836g5NsEUgbIirnV" Name="Anchor" Kind="InputPin" />
+            <Pin Id="ARXijVz1bh7QTNgWb7X2Qy" Name="Text" Kind="InputPin" />
+            <Pin Id="CROasTwWkwoLkqM5wYlvHU" Name="Paint" Kind="InputPin" />
+            <Pin Id="Tv1Q1egeIryPgQkXt2Rmf4" Name="Enabled" Kind="InputPin" />
+            <Pin Id="UhWCkVGU8BBQbhiSEPiEKe" Name="Output" Kind="OutputPin" />
+            <Pin Id="OQRaFmN29LHOuxvWRhx90y" Name="Baseline Position" Kind="OutputPin" />
+          </Node>
+        </Canvas>
+        <Patch Id="KdkgPWoT08PL2im3FyMCXv" Name="Create" />
+        <Patch Id="IuMFblaFOg7LCSiWqRCbws" Name="Update" />
+        <ProcessDefinition Id="V7S821V5X30LuPuos3Rsr8">
+          <Fragment Id="SD539DozcvzQSpXVDxZF2R" Patch="KdkgPWoT08PL2im3FyMCXv" Enabled="true" />
+          <Fragment Id="NbX3a0yfP3ZN8jexu2AgNC" Patch="IuMFblaFOg7LCSiWqRCbws" Enabled="true" />
+        </ProcessDefinition>
+        <Link Id="PsXC6TgwdNLQANClNIKYTY" Ids="TVZhAtDbOw7LntJU57NUhY,HN6q4Wl1wK4QIPon0zy0XH" />
+        <Link Id="RaiqZM8tibiPvB2jJ41CUV" Ids="UhWCkVGU8BBQbhiSEPiEKe,B0h2pfLrl5oM9pum7n9OGh" />
+        <Link Id="FeJ2nGUuKJbNe14wUBnHvt" Ids="ASkcBuPIC6LPeb6HVePBna,K3WffRruqRoPOWXEkdwmXr" />
+        <Link Id="TVYNHcHo8JyPYUJYqEb6yH" Ids="VoNat8LudkaMb6bKDrDY0o,ARXijVz1bh7QTNgWb7X2Qy" />
+      </Patch>
+    </Node>
+  </Patch>
+  <NugetDependency Id="Vr2ZQFCo6TLM4jTErmfMXC" Location="VL.Skia" Version="2025.7.4" />
+  <NugetDependency Id="L45QGQlU0JXOitIom7t13N" Location="VL.CoreLib.Windows" Version="2025.7.4" />
+  <NugetDependency Id="RGOWjomntG5N2oCICsMsLa" Location="VL.AnnaTest" Version="0.0.4-alpha" />
+</Document>

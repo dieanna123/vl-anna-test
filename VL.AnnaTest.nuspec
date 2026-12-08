@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2011/10/nuspec.xsd">
+  <metadata>
+    <id>VL.AnnaTest</id>
+    <version>1.0.0</version>
+    <title>VL.AnnaTest</title>
+    <authors>Anna</authors>
+    <owners>Anna</owners>
+    <projectUrl>https://github.com/dieanna123/VL.AnnaTest</projectUrl>
+    <license type="expression">MIT</license>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <summary>Ein Test-Paket für vvvv gamma.</summary>
+    <description>Erstes eigenes NuGet-Paket mit Skia-Nodes für vvvv gamma.</description>
+    <tags>VL, vvvv, Skia</tags>
+    <dependencies>
+      <dependency id="VL.Skia" version="7.4" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="*.vl" target="" exclude="" />
+    <file src="help\**" target="help\" exclude="" />
+  </files>
+</package>
